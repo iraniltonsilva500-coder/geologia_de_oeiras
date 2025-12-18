@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo Geológico de Oeiras - PI</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/b/bc/Globe_icon.svg">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+  <header>
+    <h1>Catálogo Geológico de Oeiras - Piauí</h1>
+    <p>Locais de Interesse Geomorfológico (LIGeom): Morro do Leme e Morro da Cruz</p>
+  </header>
+
+  <main>
+    <section id="map-section">
+      <h2>Mapa Interativo</h2>
+      <div id="map"></div>
+    </section>
+
+    <section id="cards">
+      <h2>Locais Geológicos</h2>
+
+      <div class="card">
+        <h3>Morro do Leme</h3>
+        <p><b>Localização:</b> 7°0’47,30” S | 42°7’6.55” O</p>
+        <p><b>Altitude:</b> 210 m</p>
+        <p><b>Formação geológica:</b> Rochas da Formação Cabeças (Período Devoniano)</p>
+        <p><b>Valor cultural:</b> Elevado — presença da estátua de Nossa Senhora da Vitória e procissões religiosas.</p>
+        <p><b>Valor turístico:</b> Elevado — infraestrutura com escadaria e mirante.</p>
+      </div>
+
+      <div class="card">
+        <h3>Morro da Cruz</h3>
+        <p><b>Localização:</b> 7°1’2,85” S | 42°8’44,39” O</p>
+        <p><b>Altitude:</b> 225 m</p>
+        <p><b>Formação geológica:</b> Arenitos da Formação Cabeças (Bacia do Parnaíba)</p>
+        <p><b>Valor cultural:</b> Elevado — cruz histórica abençoada pelo padre José Dias no século XIX.</p>
+        <p><b>Valor turístico:</b> Elevado — mirante panorâmico e praça com estrutura de lazer.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desenvolvido com base em Sousa (2023) — UFPI | Dados do trabalho “Aspectos culturais e turísticos dos LIGeom de Oeiras”.</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
